@@ -5,7 +5,7 @@ This Wiki contains the complete user and configuration documentation.
 
 ## Help by language
 
-- [English help](WMM English)
+- [English help](English)
 - [Ayuda en castellano](Home-es)
 - [Ajuda en català](Home-ca)
 
