@@ -13,3 +13,4 @@ This Wiki contains the complete user and configuration documentation.
 
 - [Project repository](https://github.com/makimanson/wmm)
 - [Download latest version](https://github.com/makimanson/wmm/releases)
+- [opendesktop.org](https://www.opendesktop.org/p/2363316/)
