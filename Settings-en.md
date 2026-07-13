@@ -69,4 +69,4 @@ Controls how monitors change images during the slideshow:
 
 ---
 
-[Back to English Help](Home-en)
+[Back to English Help](English)
