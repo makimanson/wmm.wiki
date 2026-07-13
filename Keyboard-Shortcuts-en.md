@@ -35,3 +35,7 @@ You can to force wallpaper rotation without using the mouse, you can set up a cu
     **On Cinnamon**
 
     `chmod +x ~/.local/share/cinnamon/applets/wmm@maki/wmm_platform/shell/cinnamon/wmm-next.sh # for Cinnamon`
+
+---
+
+[Back to English Help](Home-en)
