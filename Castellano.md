@@ -4,13 +4,13 @@ Bienvenido a la documentación de WMM (Wallpaper Multi-Monitor Manager). Aquí e
 
 ## Secciones
 
-- [Opciones](Settings-es)
-- [Favoritos](Favorites-es)
-- [Fuentes de imágenes](Image-Sources-es)
-- [Monitores](Displays-es)
-- [Miniaturas](Thumbnails-es)
-- [Presentación de diapositivas](Slideshow-es)
-- [Atajos de teclado](Keyboard-Shortcuts-es)
+- [Opciones](Opciones)
+- [Favoritos](Favoritos)
+- [Fuentes de imágenes](Fuentes de Imagenes)
+- [Monitores](Monitores)
+- [Miniaturas](Miniaturas)
+- [Presentación de diapositivas](Presentación de diapositivas)
+- [Atajos de teclado](Atajos de teclado)
 
 ---
 
