@@ -38,4 +38,4 @@ You can to force wallpaper rotation without using the mouse, you can set up a cu
 
 ---
 
-[Back to English Help](Home-en)
+[Back to English Help](English)
