@@ -26,4 +26,4 @@ Both the Presets and Favorites boxes have a trash icon button at the bottom righ
 
 ---
 
-[Back to English Help](Home-en)
+[Back to English Help](English)
