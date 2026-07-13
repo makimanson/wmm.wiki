@@ -7,7 +7,7 @@ This Wiki contains the complete user and configuration documentation.
 
 - [English help](English)
 - [Ayuda en castellano](Castellano)
-- [Ajuda en català](Home-ca)
+- [Ajuda en català](Català)
 
 ## Links
 
