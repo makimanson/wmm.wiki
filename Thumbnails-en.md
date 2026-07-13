@@ -35,4 +35,4 @@ Images you have added to the favorites list are visually highlighted with a gree
 
 ---
 
-[Back to English Help](Home-en)
+[Back to English Help](English)
