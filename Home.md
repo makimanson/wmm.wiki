@@ -5,7 +5,7 @@ This Wiki contains the complete user and configuration documentation.
 
 ## Help by language
 
-- [English help](Home-en)
+- [English help](Home‐en)
 - [Ayuda en castellano](Home-es)
 - [Ajuda en català](Home-ca)
 
