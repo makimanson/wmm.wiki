@@ -59,4 +59,4 @@ Si activas la recursividad, el árbol de carpetas se expande automáticamente pa
 
 ---
 
-[Volver a Ayuda en castellano](Caastellano)
+[Volver a Ayuda en castellano](Castellano)
