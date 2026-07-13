@@ -9,8 +9,8 @@ Bienvenido a la documentación de WMM (Wallpaper Multi-Monitor Manager). Aquí e
 - [Fuentes de imágenes](Fuentes)
 - [Monitores](Monitores)
 - [Miniaturas](Miniaturas)
-- [Presentación de diapositivas](Presentación de diapositivas)
-- [Atajos de teclado](Atajos de teclado)
+- [Presentación de diapositivas](Diapositivas)
+- [Atajos de teclado](Teclado)
 
 ---
 
