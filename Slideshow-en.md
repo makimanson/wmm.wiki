@@ -23,4 +23,4 @@ The minimum value is 1 minute. The maximum value is defined by the **"Max Freq."
 
 ---
 
-[Back to English Help](Home-en)
+[Back to English Help](English)
