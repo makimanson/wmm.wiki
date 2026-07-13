@@ -6,7 +6,7 @@ Welcome to the WMM (Wallpaper Multi-Monitor Manager) documentation. Here you wil
 
 - [Settings](Settings)
 - [Favorites](Favorites)
-- [Image Sources](Image-Sources)
+- [Image Sources](Sources)
 - [Displays](Displays)
 - [Thumbnails](Thumbnails)
 - [Slideshow](Slideshow)
