@@ -6,7 +6,7 @@ Bienvenido a la documentación de WMM (Wallpaper Multi-Monitor Manager). Aquí e
 
 - [Opciones](Opciones)
 - [Favoritos](Favoritos)
-- [Fuentes de imágenes](Fuentes de Imagenes)
+- [Fuentes de imágenes](Fuentes de Imágenes)
 - [Monitores](Monitores)
 - [Miniaturas](Miniaturas)
 - [Presentación de diapositivas](Presentación de diapositivas)
