@@ -14,4 +14,4 @@ Welcome to the WMM (Wallpaper Multi-Monitor Manager) documentation. Here you wil
 
 ---
 
-[Back to Home](Home)
+[Back to Home](Wallpaper Mult‐Monitor manager)
